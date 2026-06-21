@@ -1,0 +1,39 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    font-family:Arial,Helvetica,sans-serif;
+    background:linear-gradient(-45deg,#141e30,#243b55,#0f2027,#203a43);
+    background-size:400% 400%;
+    animation:bg 10s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+canvas{
+    display:block;
+}
+
+.info{
+    position:absolute;
+    top:20px;
+    left:20px;
+    color:white;
+    z-index:100;
+}
+
+h1{
+    font-size:32px;
+}
+
+p{
+    margin-top:5px;
+}
